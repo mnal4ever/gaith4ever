@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For You, Raith</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="wrapper">
+    <header>
+      <div class="heart">🏔️</div>
+      <h1>For You, my Raith </h1>
+      <p>Is it 25,26 or 27? (67)<br>
+      HAPPY BIRTHDAYYY!!!</p>
+      <img src="67.gif" height="200px" width="300px"><br>
+      <button class="btn-main" id="openBtn">Open</button>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Pick the correct word</h2>
+        <p id="friendsQuestion"></p>
+
+        <div class="chip-row" id="friendsChoices">
+          <button class="chip">جليد</button>
+          <button class="chip">ثليج</button>
+          <button class="chip">ice cube</button>
+          
+        </div>
+
+        <button class="btn-small" id="friendsNext">Next</button>
+        <div class="quiz-status" id="friendsStatus"></div>
+      </section>
+
+      <section class="card">
+        <h2>How well do you know me?</h2>
+        <h3 id="knowPrompt"></h3>
+        <div id="knowOptions"></div>
+        <button class="btn-small" id="knowStart">Start</button>
+        <div class="quiz-status" id="knowStatus"></div>
+      </section>
+    </div>
+    <!-- Proud Meter Card -->
+<section class="card proud-card">
+  <h2>How proud of me are you?</h2>
+  <h3>Be honest 😤</h3>
+
+  <div class="proud-images">
+    <img src="Img1.png" alt="Proud moment 1">
+    <img src="Img2.png" alt="Proud moment 2">
+  </div>
+
+  <div class="proud-slider">
+    <input type="range" id="proudRange" min="0" max="10" value="5">
+    <div class="quiz-status" id="proudValue">5 / 10</div>
+  </div>
+</section>
+
+
+    <footer>
+      Built for altitude, not noise.
+    </footer>
+  </div>
+
+<!-- Hidden audio player -->
+<div id="audioPlayer" style="display:none;">
+  <iframe
+    id="audioFrame"
+    src=""
+    allow="autoplay"
+    frameborder="0">
+  </iframe>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
